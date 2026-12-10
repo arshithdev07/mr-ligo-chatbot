@@ -2,7 +2,7 @@
   "name": "mr-ligo",
   "version": "0.1.0",
   "engines": {
-    "node": "12.11.1"
+    "node": "24.x"
   },
   "private": true,
   "dependencies": {
@@ -12,7 +12,6 @@
     "@testing-library/jest-dom": "^4.2.4",
     "@testing-library/react": "^9.5.0",
     "@testing-library/user-event": "^7.2.1",
-    "axios": "^0.18.0",
     "material-ui-slider": "^3.0.0",
     "react": "^16.13.1",
     "react-dom": "^16.13.1",
@@ -22,12 +21,12 @@
     "react-router": "^4.3.1",
     "react-router-dom": "^4.3.1",
     "react-say": "^1.1.1",
-    "react-scripts": "3.4.1",
+    "react-scripts": "5.0.1",
     "react-simple-chatbot": "^0.6.1",
     "react-speech": "^0.3.2",
     "react-speech-recognition": "^2.0.1",
     "redux": "^4.0.1",
-    "serve": "^11.3.2",
+    "serve": "^14.2.8",
     "styled-components": "^5.1.1"
   },
   "scripts": {
@@ -52,5 +51,10 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "overrides": {
+    "websocket-driver": "0.8.3",
+    "node-forge": "1.4.4",
+    "cross-spawn@6": "6.0.8"
   }
 }
